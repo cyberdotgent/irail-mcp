@@ -212,7 +212,7 @@
     "uri": "http://irail.be/stations/NMBS/008400058",
     "name": "Amsterdam CS",
     "alternative_fr": "",
-    "alternative_nl": "",
+    "alternative_nl": "Amsterdam Centraal",
     "alternative_de": "",
     "alternative_en": "",
     "longitude": "4.90063200",
@@ -344,7 +344,7 @@
     "uri": "http://irail.be/stations/NMBS/008821030",
     "name": "Antwerpen-Dam",
     "alternative_fr": "Anvers-Dam",
-    "alternative_nl": "Antwerpen-Dam",
+    "alternative_nl": "",
     "alternative_de": "",
     "alternative_en": "",
     "longitude": "4.42623800",
@@ -360,6 +360,17 @@
     "alternative_en": "Antwerp-Haven",
     "longitude": "4.379086",
     "latitude": "51.289968",
+    "country_code": "be"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008894839",
+    "name": "Antwerpen-Linkeroever",
+    "alternative_fr": "Anvers-Linkeroever",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "Antwerp-Linkeroever",
+    "longitude": "4.360044",
+    "latitude": "51.215685",
     "country_code": "be"
   },
   {
@@ -728,7 +739,7 @@
   {
     "uri": "http://irail.be/stations/NMBS/008500010",
     "name": "Basel",
-    "alternative_fr": "",
+    "alternative_fr": "Bâle",
     "alternative_nl": "Bazel",
     "alternative_de": "",
     "alternative_en": "",
@@ -880,10 +891,21 @@
     "country_code": "be"
   },
   {
+    "uri": "http://irail.be/stations/NMBS/008007799",
+    "name": "Berlin Gesundbrunnen",
+    "alternative_fr": "",
+    "alternative_nl": "Berlijn Gesundbrunnen",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "13.391000",
+    "latitude": "52.548800",
+    "country_code": "de"
+  },
+  {
     "uri": "http://irail.be/stations/NMBS/008065969",
     "name": "Berlin Hbf",
     "alternative_fr": "",
-    "alternative_nl": "",
+    "alternative_nl": "Berlijn Hbf",
     "alternative_de": "",
     "alternative_en": "",
     "longitude": "13.369548",
@@ -894,7 +916,7 @@
     "uri": "http://irail.be/stations/NMBS/008032318",
     "name": "Berlin Lichtenberg",
     "alternative_fr": "",
-    "alternative_nl": "",
+    "alternative_nl": "Berlijn Lichtenberg",
     "alternative_de": "",
     "alternative_en": "",
     "longitude": "13.4965",
@@ -905,7 +927,7 @@
     "uri": "http://irail.be/stations/NMBS/008007817",
     "name": "Berlin Ostbahnhof",
     "alternative_fr": "",
-    "alternative_nl": "",
+    "alternative_nl": "Berlijn Ostbahnhof",
     "alternative_de": "",
     "alternative_en": "",
     "longitude": "13.4500000",
@@ -1133,8 +1155,19 @@
     "country_code": "be"
   },
   {
+    "uri": "http://irail.be/stations/NMBS/008015485",
+    "name": "Bonn Hbf",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "7.097204",
+    "latitude": "50.731972",
+    "country_code": "de"
+  },
+  {
     "uri": "http://irail.be/stations/NMBS/008015577",
-    "name": "Bonn-Beuel (DE)",
+    "name": "Bonn-Beuel",
     "alternative_fr": "",
     "alternative_nl": "",
     "alternative_de": "",
@@ -2113,7 +2146,7 @@
   },
   {
     "uri": "http://irail.be/stations/NMBS/008015653",
-    "name": "Duesseldorf Flughafen (DE)",
+    "name": "Düsseldorf Flughafen",
     "alternative_fr": "",
     "alternative_nl": "",
     "alternative_de": "",
@@ -2124,10 +2157,10 @@
   },
   {
     "uri": "http://irail.be/stations/NMBS/008008094",
-    "name": "Duesseldorf Hbf",
-    "alternative_fr": "Düsseldorf Hbf",
-    "alternative_nl": "Düsseldorf Hbf",
-    "alternative_de": "Düsseldorf Hbf",
+    "name": "Düsseldorf Hbf",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
     "alternative_en": "Dusseldorf Hbf",
     "longitude": "6.795297",
     "latitude": "51.219178",
@@ -2734,13 +2767,13 @@
     "alternative_nl": "",
     "alternative_de": "",
     "alternative_en": "",
-    "longitude": "8.66361100",
-    "latitude": "50.1308300",
+    "longitude": "8.569910",
+    "latitude": "50.052930",
     "country_code": "de"
   },
   {
     "uri": "http://irail.be/stations/NMBS/008011090",
-    "name": "Frankfurt am Main Flughafen Reginalbf",
+    "name": "Frankfurt am Main Flughafen Regionalbf",
     "alternative_fr": "",
     "alternative_nl": "",
     "alternative_de": "",
@@ -2758,6 +2791,17 @@
     "alternative_en": "",
     "longitude": "8.6653708",
     "latitude": "50.1071318",
+    "country_code": "de"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008020110",
+    "name": "Freilassing",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "12.977200",
+    "latitude": "47.836700",
     "country_code": "de"
   },
   {
@@ -3166,6 +3210,17 @@
     "longitude": "4.66301",
     "latitude": "50.944251",
     "country_code": "be"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008001135",
+    "name": "Hamburg-Harburg",
+    "alternative_fr": "Hambourg-Harburg",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "9.991800",
+    "latitude": "53.456300",
+    "country_code": "de"
   },
   {
     "uri": "http://irail.be/stations/NMBS/008842846",
@@ -3927,9 +3982,9 @@
     "country_code": "be"
   },
   {
-    "uri": "http://irail.be/stations/NMBS/008019022",
-    "name": "Koblenz Hbf (DE)",
-    "alternative_fr": "",
+    "uri": "http://irail.be/stations/NMBS/008019023",
+    "name": "Koblenz Hbf",
+    "alternative_fr": "Coblence Hbf",
     "alternative_nl": "",
     "alternative_de": "",
     "alternative_en": "",
@@ -4012,6 +4067,28 @@
     "alternative_en": "",
     "longitude": "6.958823",
     "latitude": "50.942721",
+    "country_code": "de"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008015714",
+    "name": "Köln Süd",
+    "alternative_fr": "Cologne Süd",
+    "alternative_nl": "Keulen Süd",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "6.938600",
+    "latitude": "50.927100",
+    "country_code": "de"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008015321",
+    "name": "Köln-Ehrenfeld",
+    "alternative_fr": "Cologne-Ehrenfeld",
+    "alternative_nl": "Keulen-Ehrenfeld",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "6.914889",
+    "latitude": "50.951538",
     "country_code": "de"
   },
   {
@@ -4269,11 +4346,11 @@
   },
   {
     "uri": "http://irail.be/stations/NMBS/008886504",
-    "name": "Lessen",
-    "alternative_fr": "Lessines",
+    "name": "Lessines",
+    "alternative_fr": "",
     "alternative_nl": "Lessen",
-    "alternative_de": "Lessines",
-    "alternative_en": "Lessines",
+    "alternative_de": "",
+    "alternative_en": "",
     "longitude": "3.836434",
     "latitude": "50.712015",
     "country_code": "be"
@@ -4475,6 +4552,17 @@
     "longitude": "4.339434",
     "latitude": "50.773681",
     "country_code": "be"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008101073",
+    "name": "Linz Hbf",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "14.291190",
+    "latitude": "48.290530",
+    "country_code": "at"
   },
   {
     "uri": "http://irail.be/stations/NMBS/008891629",
@@ -4742,7 +4830,7 @@
   },
   {
     "uri": "http://irail.be/stations/NMBS/008019052",
-    "name": "Mainz Hbf (DE)",
+    "name": "Mainz Hbf",
     "alternative_fr": "",
     "alternative_nl": "",
     "alternative_de": "",
@@ -5269,6 +5357,17 @@
     "country_code": "be"
   },
   {
+    "uri": "http://irail.be/stations/NMBS/008019585",
+    "name": "Montabaur",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "7.825200",
+    "latitude": "50.444700",
+    "country_code": "de"
+  },
+  {
     "uri": "http://irail.be/stations/NMBS/008777300",
     "name": "Montpellier",
     "alternative_fr": "",
@@ -5454,6 +5553,17 @@
     "longitude": "5.587236",
     "latitude": "50.54762",
     "country_code": "be"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008020234",
+    "name": "München Ost",
+    "alternative_fr": "Munich Ost",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "Munich Ost",
+    "longitude": "11.603624",
+    "latitude": "48.128172",
+    "country_code": "de"
   },
   {
     "uri": "http://irail.be/stations/NMBS/008863008",
@@ -5842,14 +5952,25 @@
   },
   {
     "uri": "http://irail.be/stations/NMBS/008886561",
-    "name": "Papegem",
-    "alternative_fr": "Papignies",
+    "name": "Papignies",
+    "alternative_fr": "",
     "alternative_nl": "Papegem",
-    "alternative_de": "Papignies",
-    "alternative_en": "Papignies",
+    "alternative_de": "",
+    "alternative_en": "",
     "longitude": "3.823408",
     "latitude": "50.686585",
     "country_code": "be"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008711300",
+    "name": "Paris Est",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "2.358926",
+    "latitude": "48.877371",
+    "country_code": "fr"
   },
   {
     "uri": "http://irail.be/stations/NMBS/008727100",
@@ -6008,10 +6129,10 @@
   {
     "uri": "http://irail.be/stations/NMBS/005457076",
     "name": "Praha Hlavní Nádraží",
-    "alternative_fr": "Prague Gare centrale",
-    "alternative_nl": "Praag hoofdstation",
-    "alternative_de": "Prag Hauptbahnhof",
-    "alternative_en": "Prague Central Station",
+    "alternative_fr": "Prague hl.n.",
+    "alternative_nl": "Praag hl.n.",
+    "alternative_de": "Prag hl.n.",
+    "alternative_en": "Prague hl.n.",
     "longitude": "14.436037",
     "latitude": "50.083058",
     "country_code": "cz"
@@ -6248,10 +6369,21 @@
     "country_code": "nl"
   },
   {
+    "uri": "http://irail.be/stations/NMBS/008020174",
+    "name": "Rosenheim",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "12.120817",
+    "latitude": "47.849080",
+    "country_code": "de"
+  },
+  {
     "uri": "http://irail.be/stations/NMBS/008400530",
     "name": "Rotterdam CS",
     "alternative_fr": "",
-    "alternative_nl": "",
+    "alternative_nl": "Rotterdam Centraal",
     "alternative_de": "",
     "alternative_en": "",
     "longitude": "4.46931300",
@@ -6345,6 +6477,17 @@
     "longitude": "6.768825",
     "latitude": "43.423456",
     "country_code": "fr"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008101114",
+    "name": "Salzburg Hbf",
+    "alternative_fr": "Salzbourg Hbf",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "13.046003",
+    "latitude": "47.813239",
+    "country_code": "at"
   },
   {
     "uri": "http://irail.be/stations/NMBS/008864956",
@@ -6741,6 +6884,17 @@
     "longitude": "5.866207",
     "latitude": "50.489307",
     "country_code": "be"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008101032",
+    "name": "St. Pölten Hbf",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "15.624571",
+    "latitude": "48.208150",
+    "country_code": "at"
   },
   {
     "uri": "http://irail.be/stations/NMBS/008843406",
@@ -7174,10 +7328,10 @@
   {
     "uri": "http://irail.be/stations/NMBS/008302593",
     "name": "Venezia Santa Lucia",
-    "alternative_fr": "",
-    "alternative_nl": "",
+    "alternative_fr": "Venise Santa Lucia",
+    "alternative_nl": "Venetië Santa Lucia",
     "alternative_de": "",
-    "alternative_en": "",
+    "alternative_en": "Venice Santa Lucia",
     "longitude": "12.321039",
     "latitude": "45.440975",
     "country_code": "it"
@@ -7559,12 +7713,23 @@
   {
     "uri": "http://irail.be/stations/NMBS/008101003",
     "name": "Wien Hbf",
-    "alternative_fr": "",
-    "alternative_nl": "",
+    "alternative_fr": "Vienne Hbf",
+    "alternative_nl": "Wenen Hbf",
     "alternative_de": "",
-    "alternative_en": "Vienna Main Station",
+    "alternative_en": "Vienna Hbf",
     "longitude": "16.375864",
     "latitude": "48.184923",
+    "country_code": "at"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008103107",
+    "name": "Wien Meidling",
+    "alternative_fr": "Vienne Meidling",
+    "alternative_nl": "Wenen Meidling",
+    "alternative_de": "",
+    "alternative_en": "Vienna Meidling",
+    "longitude": "16.336225",
+    "latitude": "48.174842",
     "country_code": "at"
   },
   {
@@ -7821,17 +7986,6 @@
     "country_code": "be"
   },
   {
-    "uri": "http://irail.be/stations/NMBS/000000252",
-    "name": "Zwijndrecht-Dorp",
-    "alternative_fr": "",
-    "alternative_nl": "",
-    "alternative_de": "",
-    "alternative_en": "",
-    "longitude": "4.32567070",
-    "latitude": "51.2191653",
-    "country_code": "be"
-  },
-  {
     "uri": "http://irail.be/stations/NMBS/008800252",
     "name": "Zwijndrecht-Dorp",
     "alternative_fr": "",
@@ -7852,5 +8006,170 @@
     "longitude": "4.156639",
     "latitude": "50.56239",
     "country_code": "be"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/005453179",
+    "name": "Ústí nad Labem hl.n.",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "14.044400",
+    "latitude": "50.659700",
+    "country_code": "cz"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/005455659",
+    "name": "Děčín hl.n.",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "14.201000",
+    "latitude": "50.773500",
+    "country_code": "cz"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008006006",
+    "name": "Bad Schandau",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "14.139070",
+    "latitude": "50.918780",
+    "country_code": "de"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008006050",
+    "name": "Dresden Hbf",
+    "alternative_fr": "Dresde Hbf",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "13.731667",
+    "latitude": "51.040278",
+    "country_code": "de"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008400055",
+    "name": "Amersfoort Centraal",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "5.374167",
+    "latitude": "52.153889",
+    "country_code": "nl"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008400173",
+    "name": "Deventer",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "6.161080",
+    "latitude": "52.256970",
+    "country_code": "nl"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008502113",
+    "name": "Aarau",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "8.051251",
+    "latitude": "47.391350",
+    "country_code": "ch"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008505004",
+    "name": "Arth-Goldau",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "8.549482",
+    "latitude": "47.049152",
+    "country_code": "ch"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008505119",
+    "name": "Göschenen",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "8.588794",
+    "latitude": "46.665811",
+    "country_code": "ch"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008505213",
+    "name": "Bellinzona",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "9.029505",
+    "latitude": "46.195440",
+    "country_code": "ch"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008505300",
+    "name": "Lugano",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "8.946878",
+    "latitude": "46.005510",
+    "country_code": "ch"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008301307",
+    "name": "Como San Giovanni",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "9.072331",
+    "latitude": "45.808946",
+    "country_code": "it"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008301645",
+    "name": "Milano Porta Garibaldi",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "9.187596",
+    "latitude": "45.484597",
+    "country_code": "it"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008748400",
+    "name": "Angers-Saint-Laud",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "-0.556944",
+    "latitude": "47.464722",
+    "country_code": "fr"
+  },
+  {
+    "uri": "http://irail.be/stations/NMBS/008739600",
+    "name": "Le Mans",
+    "alternative_fr": "",
+    "alternative_nl": "",
+    "alternative_de": "",
+    "alternative_en": "",
+    "longitude": "0.192000",
+    "latitude": "47.995300",
+    "country_code": "fr"
   }
 ]
